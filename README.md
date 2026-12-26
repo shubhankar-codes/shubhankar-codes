@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Shubhankar Mishra
 
-<!--
-**shubhankar-codes/shubhankar-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a CSE (AI) student at Graphic Era Deemed to be University, building backend and AI projects. I'm interested in distributed systems and load balancing.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [ARGUS — AI-Based Load Balancer](https://github.com/shubhankar-codes/ARGUS-Load-Balancer)
+An adaptive load balancer for distributed systems using Double DQN and progress-aware HTTP routing to distribute requests across servers.
+
+### [LegalMind-RAG](https://github.com/shubhankar-codes/LegalMind-RAG)
+An Indian legal-information assistant built around a PDF corpus, retrieval-augmented generation and source-grounded answers, using MongoDB Atlas Vector Search and OpenRouter models.
+
+### [LinkPebble](https://github.com/shubhankar-codes/LinkPebble)
+A Node.js and PostgreSQL URL management platform with custom slugs, QR codes, link limits, smart routing and owner analytics. Redis caching is optional.
+
+## Tools and topics in my projects
+FastAPI · Kubernetes · Reinforcement Learning · Node.js · Express · PostgreSQL · React · TypeScript · MongoDB
+
+## Find me
+[LinkedIn](https://www.linkedin.com/in/shubhankar-codes/) · [LeetCode](https://leetcode.com/u/shubhankar-codes/)
