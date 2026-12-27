@@ -1,20 +1,32 @@
-# Hi, I'm Shubhankar Mishra
+ ███████╗██╗  ██╗██╗   ██╗██████╗ ██╗  ██╗ █████╗ ███╗   ██╗██╗  ██╗ █████╗ ██████╗
+ ██╔════╝██║  ██║██║   ██║██╔══██╗██║  ██║██╔══██╗████╗  ██║██║ ██╔╝██╔══██╗██╔══██╗
+ ███████╗███████║██║   ██║██████╔╝███████║███████║██╔██╗ ██║█████╔╝ ███████║██████╔╝
+ ╚════██║██╔══██║██║   ██║██╔══██╗██╔══██║██╔══██║██║╚██╗██║██╔═██╗ ██╔══██║██╔══██╗
+ ███████║██║  ██║╚██████╔╝██████╔╝██║  ██║██║  ██║██║ ╚████║██║  ██╗██║  ██║██║  ██║
+ ╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
 
-I'm a CSE (AI) student at Graphic Era Deemed to be University, building backend and AI projects. I'm interested in distributed systems and load balancing.
 
-## Selected projects
+SHIP · LEARN · REPEAT
 
-### [ARGUS — AI-Based Load Balancer](https://github.com/shubhankar-codes/ARGUS-Load-Balancer)
-An adaptive load balancer for distributed systems using Double DQN and progress-aware HTTP routing to distribute requests across servers.
+01 // THE_CURRENT_LOOP
 
-### [LegalMind-RAG](https://github.com/shubhankar-codes/LegalMind-RAG)
-An Indian legal-information assistant built around a PDF corpus, retrieval-augmented generation and source-grounded answers, using MongoDB Atlas Vector Search and OpenRouter models.
+name:       "Shubhankar Mishra"
+education:  "CSE (AI) @ Graphic Era Deemed to be University"
+building:   "Backend & AI projects"
+interests:  ["Distributed Systems", "Load Balancing", "Reinforcement Learning"]
+philosophy: "Small, useful work over vague claims."
 
-### [LinkPebble](https://github.com/shubhankar-codes/LinkPebble)
-A Node.js and PostgreSQL URL management platform with custom slugs, QR codes, link limits, smart routing and owner analytics. Redis caching is optional.
 
-## Tools and topics in my projects
-FastAPI · Kubernetes · Reinforcement Learning · Node.js · Express · PostgreSQL · React · TypeScript · MongoDB
+02 // SELECTED_PROJECTS
 
-## Find me
-[LinkedIn](https://www.linkedin.com/in/shubhankar-codes/) · [LeetCode](https://leetcode.com/u/shubhankar-codes/)
+03 // TOOLS_AND_TOPICS
+
+04 // SIGNALS
+
+247 contributions · 2 day streak · active loop
+
+05 // SHIPPING_CALENDAR
+
+06 // FIND_ME
+
+© 2026 Shubhankar Mishra · pixel-studio theme · Graphic Era Deemed to be University
