@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20" shape-rendering="crispEdges">
+  <title>Law book</title>
+  <path fill="#242347" d="M4 1h14v13h-1v3h1v2H4v-1H2V3h1V2h1z"/>
+  <path fill="#ff886c" d="M4 3h12v9H4z"/>
+  <path fill="#c84d53" d="M4 3h2v9H4zm3 8h9v1H7z"/>
+  <path fill="#ffdc87" d="M6 3h1v9H6zm3 2h5v2H9zm1 3h3v1h-3z"/>
+  <path fill="#ffefbf" d="M4 14h11v3H4z"/>
+  <path fill="#d89d78" d="M4 16h11v1H4z"/>
+</svg>
