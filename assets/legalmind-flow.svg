@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 720 180" width="720" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">Answering a question from legal documents</title>
+  <desc id="desc">Question → Vector search → Cited answer</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><rect x="9" y="9" width="2" height="2" fill="#26345a"/></pattern>
+    <radialGradient id="aura"><stop stop-color="#ff9779" stop-opacity=".30"/><stop offset="1" stop-color="#ff9779" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .signal,.arrive{opacity:0}
+    .status{opacity:.8}
+    @media (prefers-reduced-motion: no-preference){
+      .signal{animation:send 3.6s linear infinite}
+      .arrive{animation:light 3.6s ease-in-out infinite}
+      .next{animation-delay:1.65s}
+      .status{animation:pick 18s step-end infinite}
+      .s0{animation-delay:-11.6s}.s1{animation-delay:-4.4s}.s2{animation-delay:-15.2s}.s3{animation-delay:-8s}.s4{animation-delay:-.8s}
+    }
+    @keyframes send{
+      0%,6%{opacity:0;transform:translateX(0)}
+      10%,35%{opacity:1}
+      40%,100%{opacity:0;transform:translateX(134px)}
+    }
+    @keyframes light{0%,29%,62%,100%{opacity:0}41%{opacity:1}}
+    @keyframes pick{0%,20%,100%{opacity:.18}2%{opacity:1}}
+  </style>
+  <rect width="720" height="170" fill="#0e1836" rx="12"/>
+  <rect width="720" height="170" fill="url(#grid)" rx="12"/>
+  <g shape-rendering="crispEdges">
+    <g transform="translate(161 70)" ><path fill="#495981" d="M0 0h138v-6h4v3h4v3h4v4h-4v3h-4v3h-4V4H0z"/><g class="signal"><rect x="-10" y="0" width="10" height="4" fill="#ff9779" opacity=".48"/><rect x="0" y="-3" width="10" height="10" fill="#ff9779" /><rect x="4" y="0" width="4" height="4" fill="#fcf2db" /></g></g>
+    <g transform="translate(409 70)" ><path fill="#495981" d="M0 0h138v-6h4v3h4v3h4v4h-4v3h-4v3h-4V4H0z"/><g class="signal next"><rect x="-10" y="0" width="10" height="4" fill="#ff9779" opacity=".48"/><rect x="0" y="-3" width="10" height="10" fill="#ff9779" /><rect x="4" y="0" width="4" height="4" fill="#fcf2db" /></g></g>
+    <g transform="translate(112 72)" ><g transform="translate(-36 -36) scale(4)"><path fill="#ff9779" d="M1 1h16v12H8v1H7v1H6v1H5V13H1z"/><rect x="2" y="2" width="14" height="1" fill="#fcf2db" /><path fill="#0e1836" d="M7 4h5v1h1v3h-2v1H9V7h2V6H8v1H6V5h1zM9 10h2v2H9z"/></g></g>
+    <g transform="translate(360 72)" ><circle r="70" fill="url(#aura)" class="arrive"/><g transform="translate(-36 -36) scale(4)"><path fill="#b6c9f3" d="M4 1h7v1h2v2h1v7h-1v2h-2v1H4v-1H2v-2H1V4h1V2h2zM12 11h2v2h2v2h2v3h-3v-2h-2v-2h-2z"/><path fill="#0e1836" d="M5 3h5v1h1v1h1v5h-1v1h-1v1H5v-1H4v-1H3V5h1V4h1z"/><path fill="#76edc3" d="M5 5h4v1H6v3H5z"/></g></g>
+    <g transform="translate(608 72)" ><circle r="70" fill="url(#aura)" class="arrive next"/><g transform="translate(-36 -36) scale(4)"><path fill="#fcf2db" d="M2 0h10v2h2v2h2v14H2z"/><path fill="#b6c9f3" d="M11 0h1v2h2v2h2v1h-5z"/><rect x="4" y="6" width="10" height="1" fill="#0e1836" /><rect x="4" y="9" width="8" height="1" fill="#0e1836" /><rect x="4" y="12" width="9" height="1" fill="#0e1836" /><rect x="4" y="14" width="6" height="1" fill="#0e1836" /><rect x="10" y="9" width="8" height="8" fill="#ff9779" /><path fill="#0e1836" d="M11 12h2v2h1v-1h1v-1h1v-1h1v3h-1v1h-1v1h-2v-1h-1v-1h-1z"/></g></g>
+  </g>
+  <g fill="#f8f4eb" font-family="system-ui, sans-serif" font-weight="600" font-size="24" text-anchor="middle">
+    <text x="112" y="145">Question</text>
+    <text x="360" y="145">Vector search</text>
+    <text x="608" y="145">Cited answer</text>
+  </g>
+</svg>

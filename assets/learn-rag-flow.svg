@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 720 180" width="720" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">Finding the closest passages for a query</title>
+  <desc id="desc">Text chunks → Embeddings → Top matches</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><rect x="9" y="9" width="2" height="2" fill="#26345a"/></pattern>
+    <radialGradient id="aura"><stop stop-color="#ffd67e" stop-opacity=".30"/><stop offset="1" stop-color="#ffd67e" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .signal,.arrive{opacity:0}
+    .status{opacity:.8}
+    @media (prefers-reduced-motion: no-preference){
+      .signal{animation:send 3.6s linear infinite}
+      .arrive{animation:light 3.6s ease-in-out infinite}
+      .next{animation-delay:1.65s}
+      .status{animation:pick 18s step-end infinite}
+      .s0{animation-delay:-11.6s}.s1{animation-delay:-4.4s}.s2{animation-delay:-15.2s}.s3{animation-delay:-8s}.s4{animation-delay:-.8s}
+    }
+    @keyframes send{
+      0%,6%{opacity:0;transform:translateX(0)}
+      10%,35%{opacity:1}
+      40%,100%{opacity:0;transform:translateX(134px)}
+    }
+    @keyframes light{0%,29%,62%,100%{opacity:0}41%{opacity:1}}
+    @keyframes pick{0%,20%,100%{opacity:.18}2%{opacity:1}}
+  </style>
+  <rect width="720" height="170" fill="#0e1836" rx="12"/>
+  <rect width="720" height="170" fill="url(#grid)" rx="12"/>
+  <g shape-rendering="crispEdges">
+    <g transform="translate(161 70)" ><path fill="#495981" d="M0 0h138v-6h4v3h4v3h4v4h-4v3h-4v3h-4V4H0z"/><g class="signal"><rect x="-10" y="0" width="10" height="4" fill="#ffd67e" opacity=".48"/><rect x="0" y="-3" width="10" height="10" fill="#ffd67e" /><rect x="4" y="0" width="4" height="4" fill="#fcf2db" /></g></g>
+    <g transform="translate(409 70)" ><path fill="#495981" d="M0 0h138v-6h4v3h4v3h4v4h-4v3h-4v3h-4V4H0z"/><g class="signal next"><rect x="-10" y="0" width="10" height="4" fill="#ffd67e" opacity=".48"/><rect x="0" y="-3" width="10" height="10" fill="#ffd67e" /><rect x="4" y="0" width="4" height="4" fill="#fcf2db" /></g></g>
+    <g transform="translate(112 72)" ><g transform="translate(-36 -36) scale(4)"><rect x="1" y="1" width="13" height="4" fill="#fcf2db" /><rect x="3" y="2" width="8" height="1" fill="#0e1836" /><rect x="4" y="7" width="13" height="4" fill="#ffd67e" /><rect x="6" y="8" width="8" height="1" fill="#0e1836" /><rect x="1" y="13" width="13" height="4" fill="#b6c9f3" /><rect x="3" y="14" width="8" height="1" fill="#0e1836" /></g></g>
+    <g transform="translate(360 72)" ><circle r="70" fill="url(#aura)" class="arrive"/><g transform="translate(-36 -36) scale(4)"><rect x="2" y="2" width="2" height="2" fill="#ffd67e" /><rect x="2" y="5" width="2" height="2" fill="#344279" /><rect x="2" y="8" width="2" height="2" fill="#fcf2db" /><rect x="2" y="11" width="2" height="2" fill="#b6c9f3" /><rect x="2" y="14" width="2" height="2" fill="#65719d" /><rect x="5" y="2" width="2" height="2" fill="#65719d" /><rect x="5" y="5" width="2" height="2" fill="#fcf2db" /><rect x="5" y="8" width="2" height="2" fill="#ffd67e" /><rect x="5" y="11" width="2" height="2" fill="#b6c9f3" /><rect x="5" y="14" width="2" height="2" fill="#344279" /><rect x="8" y="2" width="2" height="2" fill="#b6c9f3" /><rect x="8" y="5" width="2" height="2" fill="#b6c9f3" /><rect x="8" y="8" width="2" height="2" fill="#b6c9f3" /><rect x="8" y="11" width="2" height="2" fill="#b6c9f3" /><rect x="8" y="14" width="2" height="2" fill="#b6c9f3" /><rect x="11" y="2" width="2" height="2" fill="#fcf2db" /><rect x="11" y="5" width="2" height="2" fill="#65719d" /><rect x="11" y="8" width="2" height="2" fill="#344279" /><rect x="11" y="11" width="2" height="2" fill="#b6c9f3" /><rect x="11" y="14" width="2" height="2" fill="#ffd67e" /><rect x="14" y="2" width="2" height="2" fill="#344279" /><rect x="14" y="5" width="2" height="2" fill="#ffd67e" /><rect x="14" y="8" width="2" height="2" fill="#65719d" /><rect x="14" y="11" width="2" height="2" fill="#b6c9f3" /><rect x="14" y="14" width="2" height="2" fill="#fcf2db" /></g></g>
+    <g transform="translate(608 72)" ><circle r="70" fill="url(#aura)" class="arrive next"/><g transform="translate(-36 -36) scale(4)"><rect x="1" y="1" width="3" height="4" fill="#ffd67e" /><rect x="6" y="1" width="11" height="4" fill="#ffd67e" /><rect x="1" y="7" width="3" height="4" fill="#b6c9f3" /><rect x="6" y="7" width="8" height="4" fill="#b6c9f3" /><rect x="1" y="13" width="3" height="4" fill="#65719d" /><rect x="6" y="13" width="5" height="4" fill="#65719d" /></g></g>
+  </g>
+  <g fill="#f8f4eb" font-family="system-ui, sans-serif" font-weight="600" font-size="24" text-anchor="middle">
+    <text x="112" y="145">Text chunks</text>
+    <text x="360" y="145">Embeddings</text>
+    <text x="608" y="145">Top matches</text>
+  </g>
+</svg>

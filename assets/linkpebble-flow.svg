@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 720 180" width="720" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">Resolving a valid short link</title>
+  <desc id="desc">Short URL → PostgreSQL → Redirect</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><rect x="9" y="9" width="2" height="2" fill="#26345a"/></pattern>
+    <radialGradient id="aura"><stop stop-color="#beafff" stop-opacity=".30"/><stop offset="1" stop-color="#beafff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .signal,.arrive{opacity:0}
+    .status{opacity:.8}
+    @media (prefers-reduced-motion: no-preference){
+      .signal{animation:send 3.6s linear infinite}
+      .arrive{animation:light 3.6s ease-in-out infinite}
+      .next{animation-delay:1.65s}
+      .status{animation:pick 18s step-end infinite}
+      .s0{animation-delay:-11.6s}.s1{animation-delay:-4.4s}.s2{animation-delay:-15.2s}.s3{animation-delay:-8s}.s4{animation-delay:-.8s}
+    }
+    @keyframes send{
+      0%,6%{opacity:0;transform:translateX(0)}
+      10%,35%{opacity:1}
+      40%,100%{opacity:0;transform:translateX(134px)}
+    }
+    @keyframes light{0%,29%,62%,100%{opacity:0}41%{opacity:1}}
+    @keyframes pick{0%,20%,100%{opacity:.18}2%{opacity:1}}
+  </style>
+  <rect width="720" height="170" fill="#0e1836" rx="12"/>
+  <rect width="720" height="170" fill="url(#grid)" rx="12"/>
+  <g shape-rendering="crispEdges">
+    <g transform="translate(161 70)" ><path fill="#495981" d="M0 0h138v-6h4v3h4v3h4v4h-4v3h-4v3h-4V4H0z"/><g class="signal"><rect x="-10" y="0" width="10" height="4" fill="#beafff" opacity=".48"/><rect x="0" y="-3" width="10" height="10" fill="#beafff" /><rect x="4" y="0" width="4" height="4" fill="#fcf2db" /></g></g>
+    <g transform="translate(409 70)" ><path fill="#495981" d="M0 0h138v-6h4v3h4v3h4v4h-4v3h-4v3h-4V4H0z"/><g class="signal next"><rect x="-10" y="0" width="10" height="4" fill="#beafff" opacity=".48"/><rect x="0" y="-3" width="10" height="10" fill="#beafff" /><rect x="4" y="0" width="4" height="4" fill="#fcf2db" /></g></g>
+    <g transform="translate(112 72)" ><g transform="translate(-36 -36) scale(4)"><path fill="#beafff" d="M2 4h6v2H3v1H2v4h1v1h5v2H2v-1H1v-1H0V6h1V5h1zM10 4h6v1h1v1h1v6h-1v1h-1v1h-6v-2h5v-1h1V7h-1V6h-5zM5 8h8v2H5z"/></g></g>
+    <g transform="translate(360 72)" ><circle r="70" fill="url(#aura)" class="arrive"/><g transform="translate(-36 -36) scale(4)"><path fill="#fcf2db" d="M2 2h14v4h-2v1H4v-1H2z"/><rect x="12" y="3" width="2" height="1" fill="#0e1836" /><path fill="#b6c9f3" d="M2 7h14v4h-2v1H4v-1H2z"/><rect x="12" y="8" width="2" height="1" fill="#0e1836" /><path fill="#b6c9f3" d="M2 12h14v4h-2v1H4v-1H2z"/><rect x="12" y="13" width="2" height="1" fill="#0e1836" /><rect x="4" y="1" width="10" height="1" fill="#fcf2db" /></g></g>
+    <g transform="translate(608 72)" ><circle r="70" fill="url(#aura)" class="arrive next"/><g transform="translate(-36 -36) scale(4)"><rect x="0" y="2" width="18" height="14" fill="#beafff" /><rect x="1" y="6" width="16" height="9" fill="#0e1836" /><rect x="1" y="3" width="1" height="1" fill="#0e1836" /><rect x="3" y="3" width="1" height="1" fill="#0e1836" /><rect x="5" y="3" width="1" height="1" fill="#0e1836" /><path fill="#fcf2db" d="M4 10h7V8h1v1h1v1h1v1h-1v1h-1v1h-1v-2H4z"/></g></g>
+  </g>
+  <g fill="#f8f4eb" font-family="system-ui, sans-serif" font-weight="600" font-size="24" text-anchor="middle">
+    <text x="112" y="145">Short URL</text>
+    <text x="360" y="145">PostgreSQL</text>
+    <text x="608" y="145">Redirect</text>
+  </g>
+</svg>
