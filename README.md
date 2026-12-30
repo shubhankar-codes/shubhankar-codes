@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop.webp" />
-    <img src="./assets/rooftop.svg" width="100%" alt="Shubhankar Mishra — Ship · Learn · Repeat" />
+    <img src="./assets/rooftop.svg" width="100%" alt="Shubhankar — Ship · Learn · Repeat" />
   </picture>
 </p>
 
